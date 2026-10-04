@@ -1,4 +1,4 @@
-# Puzzle Game - Player Persona
+# 👥 Puzzle Game - Player Persona
 <table>
 <tr>
   <td rowspan="3" colspan="2">
