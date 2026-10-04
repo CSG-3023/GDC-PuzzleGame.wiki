@@ -1,56 +1,44 @@
-<table style="width: 100%; table-layout: fixed;">
-  <colgroup>
-    <col style="width: 50%;">
-    <col style="width: 50%;">
-  </colgroup>
+## Game Title: Puzzle Adventure
+<table>
   <tr>
-    <th>Game Title: Puzzle Adventure</th>
-    <th>Player Background</th>
-  </tr>
-  <tr>
-    <td style="vertical-align: top; text-align: center;">
-      <strong>Name:</strong> <em>Ethan Riddle</em><br><br>
-      <img width="250" alt="Ethan Riddle Player Persona"
-           src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab">
+   <td rowspan="2" colspan="2" style="vertical-align: middle; text-align: center;">
+      <img width="400" height="auto" alt="Ethan Riddle Player Persona" src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab" style="display: block; margin: auto;">
     </td>
-    <td style="vertical-align: top;">
+    <td style="vertical-align: top; colspan="2"">
       <strong>Age:</strong> 10<br>
       <strong>Education:</strong> Elementary School Student<br>
       <strong>Location:</strong> Astoria, Oregon<br>
       <strong>Occupation:</strong> Student<br>
       <strong>Primary Device:</strong> Computer / Chromebook
-      <br><br>
-      <strong>Favorite Games:</strong>
+    </td>
+ <td style="vertical-align: top; colspan="2"">
+ <strong>Favorite Games:</strong>
       <ul>
         <li><em>Minecraft</em></li>
         <li><em>Portal 2</em></li>
         <li><em>The Legend of Zelda: Link's Awakening</em></li>
       </ul>
     </td>
+</tr>
+<tr>
+    <td style="vertical-align: top;" colspan="4">
+      <strong>About Ethan</strong><br><br>
+      Ethan enjoys games that let him figure things out for himself. He likes experimenting with objects, testing different ideas, and discovering what happens when game elements interact. He especially enjoys puzzles where the solution is not immediately obvious but makes sense once he understands how the system works.
+      <br><br>
+      Ethan likes the feeling of having a clever idea and seeing it work. He does not mind making mistakes when experimenting, as long as he can quickly try another solution.
+ </td>
   </tr>
   <tr>
-    <td style="vertical-align: top;">
-      <strong>About Ethan:</strong><br>
-      <strong>About Ethan:</strong><br>
-      Ethan enjoys games that let him figure things out for himself. He likes
-      experimenting with objects, testing different ideas, and discovering what
-      happens when game elements interact. He especially enjoys puzzles where
-      the solution is not immediately obvious but makes sense once he
-      understands how the system works.
-      <br><br>
-      Ethan likes the feeling of having a clever idea and seeing it work. He
-      does not mind making mistakes when experimenting, as long as he can
-      quickly try another solution.
-      <br><br>
-      <strong>Gaming Habits:</strong><br>
+ <td style="vertical-align: top; colspan="3">
+      <strong>Gaming Habbits</strong><br><br>
       Usually plays for 20–45 minutes after school or on weekends. Prefers games
       with simple controls, clear goals, and puzzles that gradually become more
       challenging. Often experiments before reading instructions and enjoys
       retrying puzzles to discover a different solution.
-    </td>
-    <td style="vertical-align: top;">
-      <strong>Accessibility Needs:</strong>
-     <ul>
+ </td>
+   <td style="vertical-align: top;" colspan="3"> 
+<strong>Accessibility Needs:</strong>
+      <ul>
         <li>Clear visual information that shows which objects can be interacted with.</li>
         <li>Controls that are simple to learn and consistent throughout the game.</li>
         <li>Readable text and instructions that provide useful information without explaining every solution.</li>
@@ -58,26 +46,45 @@
         <li>Enough time to observe, experiment, and think without requiring rapid reactions.</li>
         <li>Mistakes that can be corrected without significant penalties or lengthy resets.</li>
       </ul>
-    </td>
-  </tr>
-  <tr>
-    <td style="vertical-align: top;">
-      <strong>Gamer Motivations:</strong>
-      <!-- Gamer Motivations content -->
-    </td>
-    <td style="vertical-align: top;">
-      <strong>Frustrations:</strong>
-      <!-- Frustrations content -->
-    </td>
-  </tr>
-  <tr>
-    <td style="vertical-align: top;">
-      <strong>Player Experience Goals:</strong>
-      <!-- Player Experience Goals content -->
-    </td>
-    <td style="vertical-align: top;">
-      <strong>Needs and Expectations:</strong>
-      <!-- Needs and Expectations content -->
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
+
+
+| Player | Demographics | Faviorate Games |
+|---|---|---|
+| <img width="300" alt="Ethan Riddle Player Persona" src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab"> | **Age:** 10<br>**Education:** Elementary School Student<br>**Location:** Astoria, Oregon<br>**Occupation:** Student<br>**Primary Device:** Computer / Chromebook | • *Minecraft*<br>• *Portal 2*<br>• *The Legend of Zelda: Link's Awakening* | 
+
+|About Ethan:|Gaming Habits|
+|-----------------|-----------------|
+|Ethan enjoys games that let him figure things out for himself. He likes experimenting with objects, testing different ideas, and discovering what happens when game elements interact. He especially enjoys puzzles where the solution is not immediately obvious but makes sense once he understands how the system works.<br><br>Ethan likes the feeling of having a clever idea and seeing it work. He does not mind making mistakes when experimenting, as long as he can quickly try another solution.|Usually plays for 20–45 minutes after school or on weekends. Prefers games with simple controls, clear goals, and puzzles that gradually become more challenging. Often experiments before reading instructions and enjoys retrying puzzles to discover a different solution. |
+|Accessibility Needs <br>• Clear visual information that shows which objects can be interacted with.<br>• Controls that are simple to learn and consistent throughout the game.<br>• Readable text and instructions that provide useful information without explaining every solution.<br>• Clear visual and audio feedback when an action affects the puzzle.<br>• Enough time to observe, experiment, and think without requiring rapid reactions.<br>• Mistakes that can be corrected without significant penalties or lengthy resets. |<strong>Gamer Motivations:</strong>
+      <ul>
+        <li>
+          <strong>Mastery — Challenge:</strong>
+          Ethan enjoys puzzles that gradually become more difficult and require
+          him to apply what he has learned. Increasing complexity gives him
+          opportunities to test and improve his problem-solving skills.
+        </li>
+        <li>
+          <strong>Mastery — Strategy:</strong>
+          Ethan enjoys figuring out which actions, objects, and interactions
+          will produce the desired result. Physics, environmental relationships,
+          and puzzle rules encourage him to plan, test, and refine his solutions.
+        </li>
+        <li>
+          <strong>Creativity — Discovery:</strong>
+          Ethan enjoys experimenting to discover how objects and systems behave.
+          Unexpected interactions and environmental relationships encourage him
+          to investigate and find solutions through experimentation.
+        </li>
+        <li>
+          <strong>Achievement — Completion:</strong>
+          Ethan enjoys the satisfaction of solving a puzzle and seeing his
+          progress through the game. Completing levels and unlocking new
+          challenges gives him a clear sense that he is moving forward.
+        </li>
+      </ul>
+|
+
+
