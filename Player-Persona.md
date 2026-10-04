@@ -41,81 +41,75 @@
   <td colspan="2">
     <strong>Gamer Motivations:</strong>
     <ul>
-      <li><strong>Mastery — Challenge:</strong> Enjoys solving increasingly difficult puzzles and applying what he has learned to new challenges.</li>
-      <li><strong>Mastery — Strategy:</strong> Enjoys thinking ahead, testing possible solutions, and determining how objects and interactions can work together.</li>
-      <li><strong>Creativity — Discovery:</strong> Enjoys experimenting with objects and discovering unexpected interactions and solutions.</li>
-      <li><strong>Achievement — Completion:</strong> Enjoys solving puzzles, completing levels, and seeing his progress through the game.</li>
+      <li><strong>Mastery: Challenge</strong></li>
+      <li><strong>Mastery: Strategy</strong></li>
+      <li><strong>Creativity: Discovery</strong></li>
+      <li><strong>Achievement: Completion</strong></li>
     </ul>
   </td>
-
   <td colspan="2">
-    <strong>Frustrations:</strong>
+    <strong>Needs and Expectations:</strong>
     <ul>
-      <li>Guessing the designer's intended solution without useful feedback.</li>
-      <li>Solutions depending on obscure interactions.</li>
-      <li>Long explanations before experimentation.</li>
-      <li>Heavy punishment for incorrect solutions.</li>
-      <li>Difficulty caused by confusing controls rather than interesting problems.</li>
-      <li>Repeating tasks without learning something new.</li>
+      <li>Gradually increasing puzzle difficulty.</li>
+      <li>Puzzles that require planning and understanding object interactions.</li>
+      <li>Interactive physics that encourage experimentation and unexpected solutions.</li>
+      <li>Clear progression and satisfying puzzle completion.</li>
     </ul>
   </td>
 </tr>
 
 <tr>
   <td colspan="2">
-    <strong>Needs and Expectations:</strong>
+    <strong>Frustrations:</strong>
     <ul>
-      <li>A simple puzzle mechanic that supports experimentation.</li>
-      <li>Physics and object interactions that meaningfully affect solutions.</li>
-      <li>Consistent responses from interactive objects.</li>
-      <li>Feedback that communicates the results of experimentation.</li>
-      <li>Gradually introduced mechanics and increasing complexity.</li>
-      <li>Forgiving failure and quick retries.</li>
-      <li>Progression based on understanding systems rather than memorizing sequences.</li>
+      <li>Puzzles that require guessing the intended solution.</li>
+      <li>Limited feedback when experimenting with objects.</li>
+      <li>Punishment for trying incorrect solutions.</li>
+      <li>Confusing controls or interactions.</li>
+      <li>Repetitive puzzles that do not introduce anything new.</li>
     </ul>
   </td>
 
   <td colspan="2">
     <strong>Accessibility Needs:</strong>
     <ul>
-      <li>Clear visual information that shows which objects can be interacted with.</li>
-      <li>Controls that are simple to learn and consistent throughout the game.</li>
-      <li>Readable text and instructions that provide useful information without explaining every solution.</li>
-      <li>Clear visual and audio feedback when an action affects the puzzle.</li>
+      <li>Clear visual and audio feedback for interactive objects and puzzle actions.</li>
+      <li>Simple, consistent controls and readable instructions.</li>
       <li>Enough time to observe, experiment, and think without requiring rapid reactions.</li>
-      <li>Mistakes that can be corrected without significant penalties or lengthy resets.</li>
+      <li>Forgiving mistakes with quick retries and minimal penalties.</li>
     </ul>
   </td>
 </tr>
 
 <tr>
   <td colspan="4">
-    <strong>Player Experience Goals:</strong>
+<strong>Player Experience Goals:</strong>
+<ul>
+  <li>
+    Players will experiment with objects and discover how their physical
+    properties can be used to solve puzzles.
     <ul>
-      <li>
-        <strong>Curiosity:</strong>
-        Ethan should feel encouraged to experiment with objects and
-        investigate how different parts of the environment interact.
-      </li>
-      <li>
-        <strong>Discovery:</strong>
-        The game should allow Ethan to learn how its systems work by observing
-        cause and effect, creating moments where he discovers something he did
-        not know was possible.
-      </li>
-      <li>
-        <strong>Cleverness:</strong>
-        Physics, interactive objects, and puzzle rules should combine to create
-        satisfying <strong>“Aha!”</strong> moments when Ethan realizes how the
-        pieces can work together.
-      </li>
-      <li>
-        <strong>Progression:</strong>
-        Each level should build on concepts Ethan has learned previously,
-        allowing him to recognize what he knows and apply it to increasingly
-        complex puzzles.
-      </li>
+      <li>Experimentation = <strong>Discovery</strong></li>
+      <li>Physical properties = <strong>Strategy</strong></li>
     </ul>
+  </li>
+  <li>
+    Players will solve increasingly difficult puzzles by applying what they
+    have learned.
+    <ul>
+      <li>Increasing difficulty = <strong>Challenge</strong></li>
+      <li>Applying what they learned = <strong>Strategy</strong></li>
+    </ul>
+  </li>
+  <li>
+    Players will experience satisfaction from discovering clever solutions
+    and completing puzzles.
+    <ul>
+      <li>Clever solutions = <strong>Discovery</strong></li>
+      <li>Completing puzzles = <strong>Completion</strong></li>
+    </ul>
+  </li>
+</ul>
   </td>
 </tr>
 </table>
