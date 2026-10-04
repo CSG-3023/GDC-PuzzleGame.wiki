@@ -1,4 +1,4 @@
-## Game Title: Puzzle Adventure
+# Puzzle Game - Player Persona
 <table>
 <tr>
   <td rowspan="3">
