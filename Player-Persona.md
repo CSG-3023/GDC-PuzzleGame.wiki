@@ -4,7 +4,7 @@
 <tr>
     <td rowspan="2">
       <h3>Name: Ethan Riddle</h3>
-      <img width="300" height="auto" alt="Ethan Riddle Player Persona" src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab" style="display: block; margin: auto;">
+      <img width="400" height="auto" alt="Ethan Riddle Player Persona" src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab" style="display: block; margin: auto;">
     </td>
 <td style="vertical-align: top;">
       <strong>Age:</strong> 10<br>
