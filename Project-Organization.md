@@ -1,4 +1,4 @@
-# Project Organization
+# 🗃️ Puzzle Game - Project Organization
 
 The project uses an **asset-based folder structure** for game assets and a **namespace-based structure** for scripts. Follow the structure below when adding new project content.
 
