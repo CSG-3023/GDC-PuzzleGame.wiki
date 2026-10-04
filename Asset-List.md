@@ -1,4 +1,4 @@
-# 🗂️ Asset List
+# 🗂️ Puzzle Game - Asset List
 
 ### **Asset Table**
 
