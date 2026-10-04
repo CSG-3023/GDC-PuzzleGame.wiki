@@ -10,7 +10,7 @@
 <tr>
     <td rowspan="2" colspan="2">
       <h3>Name: Ethan Riddle</h3>
-      <img width="800" height="auto" alt="Ethan Riddle Player Persona" src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab" style="display: block; margin: auto;">
+      <img width="100" height="auto" alt="Ethan Riddle Player Persona" src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab" style="display: block; margin: auto;">
     </td>
 <td style="vertical-align: top;">
       <strong>Age:</strong> 10<br>
@@ -37,16 +37,14 @@
     </td>
 </tr>
 <tr>
-    <td style="vertical-align: top;" colspan="4">
+    <td style="vertical-align: top;" colspan="2">
       <strong>Gaming Habits</strong><br><br>
       Usually plays for 20–45 minutes after school or on weekends. Prefers games
       with simple controls, clear goals, and puzzles that gradually become more
       challenging. Often experiments before reading instructions and enjoys
       retrying puzzles to discover a different solution.
     </td>
-</tr>
-<tr>
-<td style="vertical-align: top;" colspan="4">
+<td style="vertical-align: top;" colspan="2">
       <strong>Accessibility Needs:</strong>
       <ul>
         <li>Clear visual information that shows which objects can be interacted with.</li>
