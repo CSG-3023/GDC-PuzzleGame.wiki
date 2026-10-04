@@ -1,5 +1,5 @@
 ## Game Title: Puzzle Adventure
-<table>
+<table style="font-size: 0.75em;">
   <tr>
    <td rowspan="2" colspan="2" style="vertical-align: middle; text-align: center;">
      <h3>Name: Ethan Riddle</h3>
