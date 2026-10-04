@@ -21,9 +21,6 @@
   - [Burndown Chart](Burndown-Chart)
 
 - [Asset List](Asset-List) 
-  - [Art Assets](Art-Assets) 
-  - [Audio Assets](Audio-Assets) 
-  - [Other Assets](Other-Assets) 
 
 #
 
