@@ -1,10 +1,10 @@
 # Puzzle Game - Player Persona
 <table>
 <tr>
-  <td rowspan="3">
-    <h3>Name: Ethan Riddle</h3>
+  <td rowspan="3" colspan="2">
+    <h4 style="border:none;">Name: Ethan Riddle</h4>
     <img
-      width="800"
+      width="400"
       height="auto"
       alt="Ethan Riddle Player Persona"
       src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab">
@@ -16,7 +16,7 @@
     <strong>Occupation:</strong> Student<br>
     <strong>Primary Device:</strong> Computer / Chromebook
   </td>
-  <td>
+  <td colspan="2">
     <strong>Favorite Games:</strong>
     <ul>
       <li><em>Minecraft</em></li>
@@ -25,20 +25,20 @@
     </ul>
   </td>
 <tr>
-  <td colspan="3">
+  <td colspan="4">
     <strong>About Ethan</strong>
     <p>Ethan enjoys figuring things out through experimentation. He likes testing objects, discovering how they interact, and solving puzzles whose solutions become clear once he understands the system. He enjoys the satisfaction of finding a clever solution and does not mind failure when he can quickly try again.</p>
   </td>
 </tr>
 <tr>
-  <td colspan="3">
+  <td colspan="4">
     <strong>Gaming Habits</strong>
     <p>Usually plays for 20–45 minutes after school or on weekends. Prefers simple controls, clear goals, and gradually increasing difficulty. Often experiments before reading instructions and enjoys retrying puzzles to find solutions.</p>
   </td>
 </tr>
 
 <tr>
-  <td colspan="2">
+  <td colspan="3">
     <strong>Gamer Motivations:</strong>
     <ul>
       <li><strong>Mastery: Challenge</strong></li>
@@ -47,7 +47,7 @@
       <li><strong>Achievement: Completion</strong></li>
     </ul>
   </td>
-  <td colspan="2">
+  <td colspan="3">
     <strong>Needs and Expectations:</strong>
     <ul>
       <li>Gradually increasing puzzle difficulty.</li>
@@ -59,7 +59,7 @@
 </tr>
 
 <tr>
-  <td colspan="2">
+  <td colspan="3">
     <strong>Frustrations:</strong>
     <ul>
       <li>Puzzles that require guessing the intended solution.</li>
@@ -70,7 +70,7 @@
     </ul>
   </td>
 
-  <td colspan="2">
+  <td colspan="3">
     <strong>Accessibility Needs:</strong>
     <ul>
       <li>Clear visual and audio feedback for interactive objects and puzzle actions.</li>
@@ -82,7 +82,7 @@
 </tr>
 
 <tr>
-  <td colspan="4">
+  <td colspan="6">
 <strong>Player Experience Goals:</strong>
 <ul>
   <li>
