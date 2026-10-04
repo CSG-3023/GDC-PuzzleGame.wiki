@@ -1,4 +1,4 @@
-# Puzzle Game - Concept Doc
+# 💡 Puzzle Game - Concept Doc
 
 ## Executive Summary
 
