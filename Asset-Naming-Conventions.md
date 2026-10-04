@@ -94,6 +94,6 @@ For prototypes, game jams, and small game projects, we only need a naming conven
 ### Visual Effects
 Asset Type | Prefix | Suffix | Example | Notes
 -- | -- | -- | -- | --
-Particle / VFX | PS_ | — | PS_Explosion | Visual effect used for particles, environmental effects, or other visual feedback.
-Volume | VOL_ | — | VOL_Fog | Reusable volume used to define an area for effects, triggers, gameplay systems, or other volume-based behavior.
+Particle / VFX | `PS_` | — | `PS_Explosion` | Visual effect used for particles, environmental effects, or other visual feedback.
+Volume | `VOL_` | — | `VOL_Fog` | Reusable volume used to define an area for effects, triggers, gameplay systems, or other volume-based behavior.
 
