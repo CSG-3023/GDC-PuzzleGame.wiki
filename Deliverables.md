@@ -1,4 +1,4 @@
-# Puzzle Game - Deliverables
+# 📋 Puzzle Game - Deliverables
 
 This page tracks the required deliverables for the current production milestone. Deliverables should be completed, reviewed, and accessible through the project repository or designated production platforms.
 
