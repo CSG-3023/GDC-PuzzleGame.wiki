@@ -1,7 +1,7 @@
 # Puzzle Game - Game Brief
 
 > [!Note]
-> This Game Brief is an extension of the **[Concept Document](puzzle-concept.html)**. Review the Concept Document and **[Player Persona](puzzle-persona.html)** before beginning development.
+> This Game Brief is an extension of the **[Concept Document](Concept-Document)**. Review the Concept Document and **[Player Persona(s)](Player-Persona)** before beginning development.
 
 ## Game Level Requirements
 
