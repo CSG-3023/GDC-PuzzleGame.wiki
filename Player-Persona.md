@@ -37,14 +37,16 @@
     </td>
 </tr>
 <tr>
-    <td style="vertical-align: top;" colspan="2">
+    <td style="vertical-align: top;" colspan="4">
       <strong>Gaming Habits</strong><br><br>
       Usually plays for 20–45 minutes after school or on weekends. Prefers games
       with simple controls, clear goals, and puzzles that gradually become more
       challenging. Often experiments before reading instructions and enjoys
       retrying puzzles to discover a different solution.
     </td>
-<td style="vertical-align: top;" colspan="2">
+</tr>
+<tr>
+<td style="vertical-align: top;" colspan="4">
       <strong>Accessibility Needs:</strong>
       <ul>
         <li>Clear visual information that shows which objects can be interacted with.</li>
@@ -56,6 +58,48 @@
       </ul>
     </td>
   </tr>
+<tr>
+<td style="vertical-align: top;" colspan="2">
+<strong>Gamer Motivations:</strong>
+      <ul>
+        <li>
+          <strong>Mastery — Challenge:</strong>
+          Ethan enjoys puzzles that gradually become more difficult and require
+          him to apply what he has learned. Increasing complexity gives him
+          opportunities to test and improve his problem-solving skills.
+        </li>
+        <li>
+          <strong>Mastery — Strategy:</strong>
+          Ethan enjoys figuring out which actions, objects, and interactions
+          will produce the desired result. Physics, environmental relationships,
+          and puzzle rules encourage him to plan, test, and refine his solutions.
+        </li>
+        <li>
+          <strong>Creativity — Discovery:</strong>
+          Ethan enjoys experimenting to discover how objects and systems behave.
+          Unexpected interactions and environmental relationships encourage him
+          to investigate and find solutions through experimentation.
+        </li>
+        <li>
+          <strong>Achievement — Completion:</strong>
+          Ethan enjoys the satisfaction of solving a puzzle and seeing his
+          progress through the game. Completing levels and unlocking new
+          challenges gives him a clear sense that he is moving forward.
+        </li>
+      </ul>
+</td>
+<td style="vertical-align: top;" colspan="2">
+<strong>Frustrations:</strong>
+      <ul>
+        <li>Puzzles that require guessing what the designer intended without providing useful feedback.</li>
+        <li>Solutions that depend on a single obscure interaction.</li>
+        <li>Long explanations before he can begin experimenting.</li>
+        <li>Being heavily punished for trying an incorrect solution.</li>
+        <li>Puzzles that become difficult because the controls are confusing rather than because the problem is interesting.</li>
+        <li>Repeating the same task without learning something new.</li>
+      </ul>
+</td>
+</tr>
 </table>
 
 
