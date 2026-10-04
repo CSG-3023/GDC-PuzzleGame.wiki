@@ -30,19 +30,6 @@ For prototypes, game jams, and small game projects, we only need a naming conven
 
 #
 
-### Materials & Textures
-| Asset Type | Prefix | Suffix | Example | Notes |
-|---|---|---|---|---|
-| Material | `M_` | — | `M_Grass` | Defines the visual appearance of a surface. |
-| UI Material | `M_` | `_UI` | `M_Button_UI` | Material specifically created for UI rendering. |
-| Texture | `T_` | — | `T_Grass` | Image texture used by a material or other asset. |
-| Normal Map | `T_` | `_N` | `T_Grass_N` | Texture that adds simulated surface detail for lighting. |
-| Metallic Map | `T_` | `_M` | `T_Metal_M` | Texture that defines the metallic properties of a surface. |
-| Ambient Occlusion | `T_` | `_AO` | `T_Wall_AO` | Texture that defines areas of simulated ambient shadowing. |
-| Emission Map | `T_` | `_E` | `T_Light_E` | Texture that defines areas that emit light or glow. |
-
-#
-
 ### Animation
 | Asset Type | Prefix | Suffix | Example | Notes |
 |---|---|---|---|---|
@@ -59,7 +46,27 @@ For prototypes, game jams, and small game projects, we only need a naming conven
 | Ambient Sound | `SX_` | `_AMB` | `SX_Forest_AMB` | Sound that creates environmental atmosphere or ambience. |
 | Dialogue | `DV_` | — | `DV_Guard_01` | Recorded dialogue or spoken voice. |
 
+#
+### Lights
+| Asset Type | Prefix | Suffix | Example | Notes |
+|---|---|---|---|---|
+| Light | `LT_` | — | `LT_Torch` | General-purpose light used to illuminate a scene. |
+| Directional Light | `LT_` | `_D` | `LT_Sun_D` | Light that simulates a distant source such as the sun. |
+
 # 
+
+### Materials & Textures
+| Asset Type | Prefix | Suffix | Example | Notes |
+|---|---|---|---|---|
+| Material | `M_` | — | `M_Grass` | Defines the visual appearance of a surface. |
+| UI Material | `M_` | `_UI` | `M_Button_UI` | Material specifically created for UI rendering. |
+| Texture | `T_` | — | `T_Grass` | Image texture used by a material or other asset. |
+| Normal Map | `T_` | `_N` | `T_Grass_N` | Texture that adds simulated surface detail for lighting. |
+| Metallic Map | `T_` | `_M` | `T_Metal_M` | Texture that defines the metallic properties of a surface. |
+| Ambient Occlusion | `T_` | `_AO` | `T_Wall_AO` | Texture that defines areas of simulated ambient shadowing. |
+| Emission Map | `T_` | `_E` | `T_Light_E` | Texture that defines areas that emit light or glow. |
+
+#
 
 ### Scenes / Levels
 | Asset Type | Prefix | Suffix | Example | Notes |
@@ -90,32 +97,3 @@ Asset Type | Prefix | Suffix | Example | Notes
 Particle / VFX | PS_ | — | PS_Explosion | Visual effect used for particles, environmental effects, or other visual feedback.
 Volume | VOL_ | — | VOL_Fog | Reusable volume used to define an area for effects, triggers, gameplay systems, or other volume-based behavior.
 
-#
-
-### Lights
-| Asset Type | Prefix | Suffix | Example | Notes |
-|---|---|---|---|---|
-| Light | `LT_` | — | `LT_Torch` | General-purpose light used to illuminate a scene. |
-| Directional Light | `LT_` | `_D` | `LT_Sun_D` | Light that simulates a distant source such as the sun. |
-
----
-
-## Quick Reference
-
-For most prototype and game jam projects, the following conventions will cover the majority of assets you create:
-
-| Asset Type | Prefix | Example | Notes |
-|---|---|---|---|
-| **Static Mesh** | `SM_` | `SM_Tree` | 3D model without a skeletal rig. |
-| **Skeletal Mesh** | `SK_` | `SK_Player` | 3D model with a skeletal rig. |
-| **Material** | `M_` | `M_Grass` | Defines the appearance of a surface. |
-| **Texture** | `T_` | `T_Grass` | Image used by a material or other asset. |
-| **Animation** | `ANM_` | `ANM_PlayerRun` | Animation clip or sequence. |
-| **Music** | `MX_` | `MX_MainTheme` | Music asset. |
-| **Sound Effect** | `SX_` | `SX_DoorOpen` | Gameplay or interaction sound. |
-| **Prefab** | — | `Player` | Reusable object configuration. |
-| **Sprite** | `SPR_` | `SPR_Heart` | 2D image asset. |
-| **UI Document** | `UI_` | `UI_MainMenu` | UI Toolkit layout. |
-| **Font** | `FONT_` | `FONT_Main` | Font asset. |
-| **VFX** | `PS_` | `PS_Explosion` | Particle or visual effect. |
-| **Level** | `L_` | `L_Forest` | Gameplay scene or level. |
