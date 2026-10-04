@@ -1,4 +1,4 @@
-# Puzzle Game - Game Brief
+# 📝 Puzzle Game - Game Brief
 
 > [!Note]
 > This Game Brief is an extension of the **[Concept Document](Concept-Document)**. Review the Concept Document and **[Player Persona(s)](Player-Persona)** before beginning development.
