@@ -4,7 +4,7 @@
   <td rowspan="3" colspan="2">
     <h4 style="border:none;">Name: Ethan Riddle</h4>
     <img
-      width="800"
+      width="100"
       height="auto"
       alt="Ethan Riddle Player Persona"
       src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab">
