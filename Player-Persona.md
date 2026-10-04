@@ -51,12 +51,12 @@
   <td colspan="2">
     <strong>Frustrations:</strong>
     <ul>
-      <li>Puzzles that require guessing what the designer intended without providing useful feedback.</li>
-      <li>Solutions that depend on a single obscure interaction.</li>
-      <li>Long explanations before he can begin experimenting.</li>
-      <li>Being heavily punished for trying an incorrect solution.</li>
-      <li>Puzzles that become difficult because the controls are confusing rather than because the problem is interesting.</li>
-      <li>Repeating the same task without learning something new.</li>
+      <li>Guessing the designer's intended solution without useful feedback.</li>
+      <li>Solutions depending on obscure interactions.</li>
+      <li>Long explanations before experimentation.</li>
+      <li>Heavy punishment for incorrect solutions.</li>
+      <li>Difficulty caused by confusing controls rather than interesting problems.</li>
+      <li>Repeating tasks without learning something new.</li>
     </ul>
   </td>
 </tr>
@@ -65,14 +65,13 @@
   <td colspan="2">
     <strong>Needs and Expectations:</strong>
     <ul>
-      <li>A central puzzle mechanic that is easy to understand but supports experimentation.</li>
-      <li>Physics, collisions, and triggers that have meaningful effects on puzzle solutions.</li>
-      <li>Interactive objects that respond consistently to Ethan's actions.</li>
-      <li>Clear feedback that helps Ethan understand the results of his experiments.</li>
-      <li>Levels that introduce concepts gradually before combining them into more complex challenges.</li>
-      <li>A forgiving environment where experimentation and failure are part of learning.</li>
-      <li>A clear sense of progression from one puzzle to the next.</li>
-      <li>Puzzle solutions that reward understanding the game's systems rather than memorizing a sequence of actions.</li>
+      <li>A simple puzzle mechanic that supports experimentation.</li>
+      <li>Physics and object interactions that meaningfully affect solutions.</li>
+      <li>Consistent responses from interactive objects.</li>
+      <li>Feedback that communicates the results of experimentation.</li>
+      <li>Gradually introduced mechanics and increasing complexity.</li>
+      <li>Forgiving failure and quick retries.</li>
+      <li>Progression based on understanding systems rather than memorizing sequences.</li>
     </ul>
   </td>
 
