@@ -17,9 +17,6 @@
 
 #### 📊 Production & Management
 - [Delieverables](Deliverables)
-- [Timeline](Timeline) 
-  - [Burndown Chart](Burndown-Chart)
-
 - [Asset List](Asset-List) 
 
 #
