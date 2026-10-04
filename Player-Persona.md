@@ -2,6 +2,7 @@
 <table>
   <tr>
    <td rowspan="2" colspan="2" style="vertical-align: middle; text-align: center;">
+     <h3>Name: Ethan Riddle</h3>
       <img width="400" height="auto" alt="Ethan Riddle Player Persona" src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab" style="display: block; margin: auto;">
     </td>
     <td style="vertical-align: top; colspan="2"">
