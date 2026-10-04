@@ -10,8 +10,8 @@
 
 #
 
-#### 🧭 Quest Design
-- [Quest/Puzzle Document](Quest-Puzzle-Document) 
+#### 🏗️ Technical Design
+- [Class Diagram](Class-Diagram)
 
 #
 
