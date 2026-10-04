@@ -26,7 +26,10 @@ Assets/
     └── SPR_PowerUp
 ```
 
-Only create folders that are required by the project. Avoid empty or unnecessary folders.
+- Only create folders that are required by the project. **Avoid empty or unnecessary folders.**
+- See [Asset Naming Conventions](Asset-Naming-Conventions) for asset naming requirements.
+
+#
 
 ## Scripts
 
@@ -42,5 +45,4 @@ Scripts/
     └── General/
         └── [Component].cs
 ```
-
-Shared or general-purpose components
+- `General/` contains shared or general-purpose components that do not fit into a more specific category.
