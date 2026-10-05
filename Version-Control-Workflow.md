@@ -81,7 +81,7 @@ Small fixes or changes that are part of an existing body of work should remain o
 
 Commits document **individual changes** within a branch.
 
-Each commit message should follow this format: `type: description`
+Each commit message should follow this format: `type: description.`
 
 | Type | Purpose | Example |
 |---|---|---|
