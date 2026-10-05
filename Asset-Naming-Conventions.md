@@ -17,8 +17,6 @@ Use **PascalCase** for descriptive names and avoid spaces, special characters, a
 
 ## Common Game Asset Naming Convention
 
-For prototypes, game jams, and small game projects, we only need a naming convention for the asset types we are most likely to create and use. The goal is not to create a complicated production pipeline, but to make assets easy to identify and find as the project grows.
-
 ### 2D & 3D Assets
 | Asset Type | Prefix | Suffix | Example | Notes |
 |---|---|---|---|---|
