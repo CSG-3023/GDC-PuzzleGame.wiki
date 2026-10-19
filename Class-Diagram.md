@@ -4,4 +4,4 @@ The class diagram provides a visual representation of the game's code structure,
 
 ## Code Structure
 
-_[Insert exported Visual Studio class diagram here.]_
+<img width="914" height="785" alt="PuzzleGame-ClassDiagram" src="https://github.com/user-attachments/assets/796070b9-1728-4c67-ae76-34b6ff1f2ccb" />
