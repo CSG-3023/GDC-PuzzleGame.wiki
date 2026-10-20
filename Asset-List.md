@@ -1,6 +1,6 @@
 # 🗂️ Puzzle Game - Asset List
 
-### **Asset Table**
+## Unity Packages
 
 | Name | Details |
 |--------|-------------|
@@ -20,6 +20,53 @@
 | **Dependencies** | Cinemachine package |
 | **Approval Status** | approved |
 | **Notes** | |
+
+---
+
+
+## Font Assets
+
+| Name | Details |
+|---|---|
+| **Asset File Name** | `OpenSans-Regular.ttf` (or the appropriate weight/style filename) |
+| **Asset Image** | NA |
+| **Asset Type** | Other — Typography / Font |
+| **Format** | TTF, OTF, WOFF, WOFF2 (depending on download and use) |
+| **Source / Origin** | Free — Google Fonts |
+| **Creator / Composer** | Steve Matteson |
+| **URL / Reference** | https://fonts.google.com/specimen/Open+Sans |
+| **License / Usage Rights** | SIL Open Font License (OFL) 1.1 — free for personal and commercial use, subject to license terms |
+| **Intended Use** | Body text, menus, UI elements, buttons, instructions, and general interface typography |
+| **Status** | Final|
+| **Team Member Responsible** | Professor Akram|
+| **Date Added / Updated** | October 12, 2026 |
+| **Version Number** | NA |
+| **Dependencies** | NA |
+| **Approval Status** | Approved |
+| **Notes** | Sans-serif font designed for readability across screen sizes. Specify the exact weights used in the project, such as Regular, Medium, Semibold, or Bold. Include the OFL license with redistributed font files where required. |
+
+| Name | Details |
+|---|---|
+| **Asset File Name** | `Bangers-Regular.ttf` |
+| **Asset Image** | NA |
+| **Asset Type** | Other — Typography / Font |
+| **Format** | TTF, OTF, WOFF, WOFF2 (depending on download and use) |
+| **Source / Origin** | Free — Google Fonts |
+| **Creator / Composer** | Vernon Adams |
+| **URL / Reference** | https://fonts.google.com/specimen/Bangers |
+| **License / Usage Rights** | SIL Open Font License (OFL) 1.1 — free for personal and commercial use, subject to license terms |
+| **Intended Use** | Game titles, headings, comic-style text, callouts, badges, and prominent UI labels |
+| **Status** | Final |
+| **Team Member Responsible** | Professor Akram |
+| **Date Added / Updated** | October 12, 2026 |
+| **Version Number** | NA |
+| **Dependencies** | NA |
+| **Approval Status** | Approved |
+| **Notes** | Display font with a bold, comic-book aesthetic. Best suited to short headings and emphasis rather than long passages of body text. Include the OFL license with redistributed font files where required. |
+
+---
+
+### Asset Table Template
 
 | Name | Details |
 |--------|-------------|
